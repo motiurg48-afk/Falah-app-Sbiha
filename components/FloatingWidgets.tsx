@@ -8,7 +8,7 @@ import { supabase } from '@/lib/supabase';
 import catalogJson from '@/data/products.json';
 
 const WHATSAPP = '919332376959';
-const WA_URL = `https://wa.me/${WHATSAPP}?text=Hello%20FALAH,%20I%20need%20help`;
+const WA_URL = `https://wa.me/${WHATSAPP}?text=Hello%20ARSIAN%20SMART%20AGRO,%20I%20need%20help`;
 
 type Msg = { from: 'bot' | 'user'; text: string };
 
@@ -156,7 +156,7 @@ export default function FloatingWidgets({ catalog }: { catalog?: ProductInfo[] }
               </div>
               <div>
                 <span className="text-sm font-bold block leading-tight text-[#F3E7BE]">{t('chatTitle')}</span>
-                <span className="text-[9px] text-[#D4AF37] tracking-wide">FALAH Customer Care • Online</span>
+                <span className="text-[9px] text-[#D4AF37] tracking-wide">ARSIAN SMART AGRO Customer Care • Online</span>
               </div>
             </div>
             <button onClick={() => setChatOpen(false)} className="text-[#D4AF37]/80 hover:text-[#FFE066] transition" aria-label="Close chat">

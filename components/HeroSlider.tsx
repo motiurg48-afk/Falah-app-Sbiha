@@ -47,7 +47,7 @@ export default function HeroSlider({ banners, ctaLabel }: { banners: HeroBanner[
           <>
             <img
               src={b.image_url}
-              alt={b.title || 'FALAH banner'}
+              alt={b.title || 'ARSIAN SMART AGRO banner'}
               className="absolute inset-0 w-full h-full object-cover"
               style={active ? { animation: `heroKenBurns ${INTERVAL_MS + 1500}ms ease-out forwards` } : undefined}
               loading={i === 0 ? 'eager' : 'lazy'}

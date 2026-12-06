@@ -5,7 +5,7 @@ import { useLang } from '@/lib/i18n';
 import { submitReturnRequest } from '@/lib/supabase';
 
 const WHATSAPP_SUPPORT_URL =
-  'https://wa.me/919332376959?text=Hello%20FALAH,%20I%20have%20a%20return%2Freplacement%20request%20with%20my%20unboxing%20video';
+  'https://wa.me/919332376959?text=Hello%20ARSIAN%20SMART%20AGRO,%20I%20have%20a%20return%2Freplacement%20request%20with%20my%20unboxing%20video';
 
 export default function ReturnRequestModal({ onClose }: { onClose: () => void }) {
   const { t } = useLang();

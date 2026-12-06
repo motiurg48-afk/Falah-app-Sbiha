@@ -46,7 +46,7 @@ export function useInvoiceGenerator() {
     doc.setTextColor(212, 175, 55);
     doc.setFont('helvetica', 'bold');
     doc.setFontSize(22);
-    doc.text('FALAH', 14, 18);
+    doc.text('ARSIAN SMART AGRO', 14, 18);
 
     doc.setTextColor(220, 220, 220);
     doc.setFont('helvetica', 'normal');
@@ -156,11 +156,11 @@ export function useInvoiceGenerator() {
     doc.setFont('helvetica', 'normal');
     doc.setFontSize(8.5);
     doc.setTextColor(120, 120, 120);
-    doc.text('Thank you for shopping with FALAH!', W / 2, H - 15, { align: 'center' });
+    doc.text('Thank you for shopping with ARSIAN SMART AGRO!', W / 2, H - 15, { align: 'center' });
     doc.text('For support or inquiries, please contact our helpline.', W / 2, H - 10, { align: 'center' });
 
     // Save PDF
-    doc.save(`FALAH_Invoice_${d.orderCode}.pdf`);
+    doc.save(`ARSIAN SMART AGRO_Invoice_${d.orderCode}.pdf`);
   };
 
   return { generateInvoice };

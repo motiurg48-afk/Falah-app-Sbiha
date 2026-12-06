@@ -8,7 +8,7 @@ export default function ShareButtons({ productId, title, price }: { productId: s
   const [copied, setCopied] = useState(false);
 
   const url = () => `${window.location.origin}/?product=${encodeURIComponent(productId)}`;
-  const text = () => `${title} — ₹${price} | FALAH`;
+  const text = () => `${title} — ₹${price} | ARSIAN SMART AGRO`;
 
   const open = (href: string) => window.open(href, '_blank', 'noopener,noreferrer');
 

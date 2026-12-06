@@ -1,5 +1,5 @@
 // Matiur's AI knowledge brain: language auto-detection + a comprehensive
-// keyword-intent knowledge base covering FALAH's fabrics, sizing, shipping,
+// keyword-intent knowledge base covering ARSIAN SMART AGRO's fabrics, sizing, shipping,
 // payments, policies, wholesale and product care — in bn / en / hi / ur.
 
 export type Lang = 'bn' | 'en' | 'hi' | 'ur';
@@ -192,15 +192,15 @@ const INTENTS: Intent[] = [
   },
   {
     match: (s) =>
-      hasEn(s, ['coupon', 'promo', 'discount', 'offer', 'code falah', 'falah10']) ||
+      hasEn(s, ['coupon', 'promo', 'discount', 'offer', 'code arsian', 'arsian10']) ||
       s.includes('কুপন') || s.includes('প্রোমো') || s.includes('ছাড়') || s.includes('ডিসকাউন্ট') || s.includes('অফার') ||
       s.includes('कूपन') || s.includes('प्रोमो') || s.includes('छूट') || s.includes('डिस्काउंट') || s.includes('ऑफर') ||
       s.includes('کوپن') || s.includes('پرومو') || s.includes('رعایت') || s.includes('ڈسکاؤنٹ') || s.includes('آفر'),
     answer: {
-      bn: 'ডিসকাউন্টের জন্য চেকআউটে "প্রোমো কোড" ঘরে কোডটি লিখে Apply চাপুন — যেমন FALAH10 (১০% ছাড়)। সব চালু অফার জানতে হোয়াটসঅ্যাপে মেসেজ করতে পারেন। ঈদ, রমজান ও বিশেষ উপলক্ষে বড় ডিসকাউন্ট চালু হয়!',
-      en: 'For discounts, type your code in the "Promo Code" box at checkout and tap Apply — for example FALAH10 (10% off). Message us on WhatsApp to know every active offer. Bigger discounts run during Eid, Ramadan and special occasions!',
-      hi: 'छूट के लिए चेकआउट पर "प्रोमो कोड" बॉक्स में कोड डालकर Apply दबाएँ — जैसे FALAH10 (10% छूट)। सभी चालू ऑफर जानने के लिए WhatsApp पर मैसेज करें। ईद, रमज़ान और खास मौकों पर बड़ी छूट चलती है!',
-      ur: 'رعایت کے لیے چیک آؤٹ پر "پرومو کوڈ" باکس میں کوڈ لکھ کر Apply دبائیں — مثلاً FALAH10 (10% رعایت)۔ تمام جاری آفرز جاننے کے لیے واٹس ایپ پر میسج کریں۔ عید، رمضان اور خاص مواقع پر بڑی رعایتیں ہوتی ہیں!',
+      bn: 'ডিসকাউন্টের জন্য চেকআউটে "প্রোমো কোড" ঘরে কোডটি লিখে Apply চাপুন — যেমন ARSIAN10 (১০% ছাড়)। সব চালু অফার জানতে হোয়াটসঅ্যাপে মেসেজ করতে পারেন। ঈদ, রমজান ও বিশেষ উপলক্ষে বড় ডিসকাউন্ট চালু হয়!',
+      en: 'For discounts, type your code in the "Promo Code" box at checkout and tap Apply — for example ARSIAN10 (10% off). Message us on WhatsApp to know every active offer. Bigger discounts run during Eid, Ramadan and special occasions!',
+      hi: 'छूट के लिए चेकआउट पर "प्रोमो कोड" बॉक्स में कोड डालकर Apply दबाएँ — जैसे ARSIAN10 (10% छूट)। सभी चालू ऑफर जानने के लिए WhatsApp पर मैसेज करें। ईद, रमज़ान और खास मौकों पर बड़ी छूट चलती है!',
+      ur: 'رعایت کے لیے چیک آؤٹ پر "پرومو کوڈ" باکس میں کوڈ لکھ کر Apply دبائیں — مثلاً ARSIAN10 (10% رعایت)۔ تمام جاری آفرز جاننے کے لیے واٹس ایپ پر میسج کریں۔ عید، رمضان اور خاص مواقع پر بڑی رعایتیں ہوتی ہیں!',
     },
   },
   {
@@ -263,15 +263,15 @@ const INTENTS: Intent[] = [
   // ---------- STORE / TRUST ----------
   {
     match: (s) =>
-      hasEn(s, ['who are you', 'about', 'falah', 'kolkata', 'store', 'shop', 'company', 'brand', 'trust', 'genuine', 'real']) ||
-      s.includes('কে আপনারা') || s.includes('ফালাহ') || s.includes('কলকাতা') || s.includes('দোকান') || s.includes('আসল') ||
-      s.includes('कौन हैं आप') || s.includes('फालाह') || s.includes('कोलकाता') || s.includes('दुकान') || s.includes('असली') ||
-      s.includes('آپ کون') || s.includes('فلاح') || s.includes('کولکاتا') || s.includes('دکان') || s.includes('اصل'),
+      hasEn(s, ['who are you', 'about', 'arsian smart agro', 'kolkata', 'store', 'shop', 'company', 'brand', 'trust', 'genuine', 'real']) ||
+      s.includes('কে আপনারা') || s.includes('ARSIAN SMART AGRO') || s.includes('কলকাতা') || s.includes('দোকান') || s.includes('আসল') ||
+      s.includes('कौन हैं आप') || s.includes('ARSIAN SMART AGRO') || s.includes('कोलकाता') || s.includes('दुकान') || s.includes('असली') ||
+      s.includes('آپ کون') || s.includes('ARSIAN SMART AGRO') || s.includes('کولکاتا') || s.includes('دکان') || s.includes('اصل'),
     answer: {
-      bn: 'আসসালামু আলাইকুম! আমি মতিউর — team by FALAH । FALAH কলকাতা-ভিত্তিক একটি বিশ্বস্ত মোডেস্ট ইসলামিক পোশাক ব্র্যান্ড — প্রিমিয়াম আবায়া, বোরকা, খিমার ও হিজাব সেট, কাস্টম সাইজিং এবং সারা ভারতে ডেলিভারি। নিজস্ব প্রোডাকশন হাব থাকায দাম ন্যায্য এবং মান নিয়ন্ত্রিত। শত শত সন্তুষ্ট কাস্টমার আমাদের বিশ্বস্ততার প্রমাণ।',
-      en: 'Assalamu Alaikum! I am Matiur, team by FALAH. FALAH is a trusted modest Islamic apparel brand based in Kolkata — premium abayas, borkhas, khimars and hijab sets, with custom sizing and delivery across India. Having our own production hub keeps prices fair and quality controlled. Hundreds of happy customers vouch for us.',
-      hi: 'आससालामु अलैकुम! मैं मतिउर, team by FALAH । FALAH कोलकाता आधारित एक भरोसेमंद मोडेस्ट इस्लामिक पोशाक ब्रांड है — प्रीमियम अबाया, बुर्का, खिमार और हिजाब सेट, कस्टम साइज़िंग और पूरे भारत में डिलीवरी। अपना प्रोडक्शन हब होने से दाम उचित और गुणवत्ता नियंत्रित रहती है। सैकड़ों संतुष्ट ग्राहक हमारी पहचान हैं।',
-      ur: 'السلام علیکم! میں مطیع اللہ، team by FALAH ہوں۔ FALAH کولکاتا میں قائم ایک مستند مڈسٹ اِسلامی لباس برانڈ ہے — پریمیم عبا، برقعہ، خمار اور حجاب سیٹ، کسٹم سائزنگ اور پورے ہندوستان میں ڈیلیوری۔ اپنا پروڈکشن ہب ہونے سے قیمت منصفانہ اور کوالٹی کنٹرولڈ رہتی ہے۔ سینکڑوں مطمئن گاہک ہماری پہچان ہیں۔',
+      bn: 'আসসালামু আলাইকুম! আমি মতিউর — team by ARSIAN SMART AGRO । ARSIAN SMART AGRO কলকাতা-ভিত্তিক একটি বিশ্বস্ত মোডেস্ট ইসলামিক পোশাক ব্র্যান্ড — প্রিমিয়াম আবায়া, বোরকা, খিমার ও হিজাব সেট, কাস্টম সাইজিং এবং সারা ভারতে ডেলিভারি। নিজস্ব প্রোডাকশন হাব থাকায দাম ন্যায্য এবং মান নিয়ন্ত্রিত। শত শত সন্তুষ্ট কাস্টমার আমাদের বিশ্বস্ততার প্রমাণ।',
+      en: 'Assalamu Alaikum! I am Matiur, team by ARSIAN SMART AGRO. ARSIAN SMART AGRO is a trusted modest Islamic apparel brand based in Kolkata — premium abayas, borkhas, khimars and hijab sets, with custom sizing and delivery across India. Having our own production hub keeps prices fair and quality controlled. Hundreds of happy customers vouch for us.',
+      hi: 'आससालामु अलैकुम! मैं मतिउर, team by ARSIAN SMART AGRO । ARSIAN SMART AGRO कोलकाता आधारित एक भरोसेमंद मोडेस्ट इस्लामिक पोशाक ब्रांड है — प्रीमियम अबाया, बुर्का, खिमार और हिजाब सेट, कस्टम साइज़िंग और पूरे भारत में डिलीवरी। अपना प्रोडक्शन हब होने से दाम उचित और गुणवत्ता नियंत्रित रहती है। सैकड़ों संतुष्ट ग्राहक हमारी पहचान हैं।',
+      ur: 'السلام علیکم! میں مطیع اللہ، team by ARSIAN SMART AGRO ہوں۔ ARSIAN SMART AGRO کولکاتا میں قائم ایک مستند مڈسٹ اِسلامی لباس برانڈ ہے — پریمیم عبا، برقعہ، خمار اور حجاب سیٹ، کسٹم سائزنگ اور پورے ہندوستان میں ڈیلیوری۔ اپنا پروڈکشن ہب ہونے سے قیمت منصفانہ اور کوالٹی کنٹرولڈ رہتی ہے۔ سینکڑوں مطمئن گاہک ہماری پہچان ہیں۔',
     },
   },
   {
@@ -311,10 +311,10 @@ const INTENTS: Intent[] = [
       s.includes('नमस्ते') || s.includes('हैलो') || s.includes('कैसे हैं') || s.includes('सलाम') ||
       s.includes('سلام') || s.includes('ہیلو') || s.includes('کیسے ہیں'),
     answer: {
-      bn: 'ওয়া আলাইকুমুস সালাম! আমি মতিউর — team by FALAH । আপনি কেমন আছেন? আবায়া, সাইজ, ডেলিভারি বা পেমেন্ট — যেকোনো বিষয়ে খুশি মনে জিজ্ঞেস করুন।',
-      en: 'Wa Alaikumus Salam! I am Matiur, team by FALAH. How are you today? Ask me anything about abayas, sizing, delivery or payments.',
-      hi: 'वा अलैकुमुस सलाम! मैं मतिउर, team by FALAH । आप कैसे हैं? अबाया, साइज़, डिलीवरी या भुगतान — कुछ भी पूछिए।',
-      ur: 'وعلیکم السلام! میں مطیع اللہ، team by FALAH ہوں۔ آپ کیسے ہیں؟ عبا، سائز، ڈیلیوری یا ادائیگی — کچھ بھی پوچھیں۔',
+      bn: 'ওয়া আলাইকুমুস সালাম! আমি মতিউর — team by ARSIAN SMART AGRO । আপনি কেমন আছেন? আবায়া, সাইজ, ডেলিভারি বা পেমেন্ট — যেকোনো বিষয়ে খুশি মনে জিজ্ঞেস করুন।',
+      en: 'Wa Alaikumus Salam! I am Matiur, team by ARSIAN SMART AGRO. How are you today? Ask me anything about abayas, sizing, delivery or payments.',
+      hi: 'वा अलैकुमुस सलाम! मैं मतिउर, team by ARSIAN SMART AGRO । आप कैसे हैं? अबाया, साइज़, डिलीवरी या भुगतान — कुछ भी पूछिए।',
+      ur: 'وعلیکم السلام! میں مطیع اللہ، team by ARSIAN SMART AGRO ہوں۔ آپ کیسے ہیں؟ عبا، سائز، ڈیلیوری یا ادائیگی — کچھ بھی پوچھیں۔',
     },
   },
   {
@@ -324,10 +324,10 @@ const INTENTS: Intent[] = [
       s.includes('धन्यवाद') || s.includes('शुक्रिया') || s.includes('जजाक') || s.includes('अच्छा लगा') ||
       s.includes('شکریہ') || s.includes('جزاک') || s.includes('پسند آیا'),
     answer: {
-      bn: 'ওয়া জাযাকুমুল্লাহু খাইরান! আমি মতিউর — team by FALAH । আমাদের দোয়া ও সাপোর্টের জন্য সবসময় পাশে থাকুন। আবার কিছু জানতে চাইলে বলবেন!',
-      en: 'Wa Jazakumullahu Khairan! I am Matiur, team by FALAH. Thank you for your kind words. Keep us in your duas — and ask me anytime you need help!',
-      hi: 'वा जज़ाकुमुल्लाहु खैरन! मैं मतिउर, team by FALAH । आपके प्यारे शब्दों के लिए शुक्रिया। हमें दुआओं में याद रखें — मदद चाहिए तो कभी भी पूछें!',
-      ur: 'وجزا کم اللہ خیرا! میں مطیع اللہ، team by FALAH ہوں۔ آپ کے پیارے الفاظ کا شکریہ۔ دعاؤں میں یاد رکھیے — مدد چاہیے تو کبھی بھی پوچھیے!',
+      bn: 'ওয়া জাযাকুমুল্লাহু খাইরান! আমি মতিউর — team by ARSIAN SMART AGRO । আমাদের দোয়া ও সাপোর্টের জন্য সবসময় পাশে থাকুন। আবার কিছু জানতে চাইলে বলবেন!',
+      en: 'Wa Jazakumullahu Khairan! I am Matiur, team by ARSIAN SMART AGRO. Thank you for your kind words. Keep us in your duas — and ask me anytime you need help!',
+      hi: 'वा जज़ाकुमुल्लाहु खैरन! मैं मतिउर, team by ARSIAN SMART AGRO । आपके प्यारे शब्दों के लिए शुक्रिया। हमें दुआओं में याद रखें — मदद चाहिए तो कभी भी पूछें!',
+      ur: 'وجزا کم اللہ خیرا! میں مطیع اللہ، team by ARSIAN SMART AGRO ہوں۔ آپ کے پیارے الفاظ کا شکریہ۔ دعاؤں میں یاد رکھیے — مدد چاہیے تو کبھی بھی پوچھیے!',
     },
   },
   {
@@ -337,10 +337,10 @@ const INTENTS: Intent[] = [
       s.includes('अलविदा') || s.includes('अल्लाह हाफ़िज़') || s.includes('ख़ुदा हाफ़िज़') ||
       s.includes('خدا حافظ') || s.includes('اللہ حافظ') || s.includes('الوداع'),
     answer: {
-      bn: 'আল্লাহ হাফেজ! আমি মতিউর — team by FALAH । যেকোনো সময় প্রয়োজন হলে ফিরে আসবেন, আমরা সবসময় পাশে আছি। শুভকামনা ও দোয়া রইল।',
-      en: 'Allah Hafiz! I am Matiur, team by FALAH. Come back anytime you need anything — we are always here for you. Best wishes and duas!',
-      hi: 'अल्लाह हाफ़िज़! मैं मतिउर, team by FALAH । कभी भी ज़रूरत हो तो लौट आइए — हम हमेशा आपके साथ हैं। शुभकामनाएँ और दुआएँ!',
-      ur: 'اللہ حافظ! میں مطیع اللہ، team by FALAH ہوں۔ جب بھی ضرورت ہو واپس آئیں — ہم ہمیشہ آپ کے ساتھ ہیں۔ نیک تمنائیں اور دعائیں!',
+      bn: 'আল্লাহ হাফেজ! আমি মতিউর — team by ARSIAN SMART AGRO । যেকোনো সময় প্রয়োজন হলে ফিরে আসবেন, আমরা সবসময় পাশে আছি। শুভকামনা ও দোয়া রইল।',
+      en: 'Allah Hafiz! I am Matiur, team by ARSIAN SMART AGRO. Come back anytime you need anything — we are always here for you. Best wishes and duas!',
+      hi: 'अल्लाह हाफ़िज़! मैं मतिउर, team by ARSIAN SMART AGRO । कभी भी ज़रूरत हो तो लौट आइए — हम हमेशा आपके साथ हैं। शुभकामनाएँ और दुआएँ!',
+      ur: 'اللہ حافظ! میں مطیع اللہ، team by ARSIAN SMART AGRO ہوں۔ جب بھی ضرورت ہو واپس آئیں — ہم ہمیشہ آپ کے ساتھ ہیں۔ نیک تمنائیں اور دعائیں!',
     },
   },
 
@@ -352,10 +352,10 @@ const INTENTS: Intent[] = [
       s.includes('मैं लड़का') || s.includes('मैं पुरुष') || s.includes('अपू नहीं') || s.includes('भाई कहें') || s.includes('मैं भाई') ||
       s.includes('میں لڑکا') || s.includes('میں مرد') || s.includes('اپو نہیں') || s.includes('بھائی کہیں') || s.includes('میں بھائی'),
     answer: {
-      bn: 'মাআফ করবেন ভাই! আমি মতিউর — team by FALAH । ভুলে "আপু" বলে ফেলেছি, দুঃখিত। এখন থেকে আপনাকে ভাই বলেই সম্বোধন করব, ইনশাআল্লাহ। আপনার জন্য আমাদের নেট ক্যাপ, টুপি এবং ভাইদের জন্য বিশেষ প্রোডাক্টও দেখতে পারেন। আর কী জানতে চান?',
-      en: 'My apologies, brother! I am Matiur, team by FALAH. Sorry for calling you "Apu" by mistake. From now on I will address you as brother, InshaAllah. You may also like our prayer caps and products made for brothers. Anything else I can help with?',
-      hi: 'माफ़ करें भाई! मैं मतिउर, team by FALAH । गलती से "अपू" कह दिया, क्षमा करें। अब से आपको भाई ही कहूँगा, इंशाअल्लाह। आपके लिए हमारे टोपी और भाइयों के प्रोडक्ट भी देख सकते हैं। और कुछ मदद करूँ?',
-      ur: 'معاف کریں بھائی! میں مطیع اللہ، team by FALAH ہوں۔ غلطی سے "اپو" کہہ دیا، معذرت۔ اب آپ کو بھائی ہی کہوں گا، ان شاء اللہ۔ آپ کے لیے ہماری ٹوپیاں اور بھائیوں کے پروڈکٹس بھی دیکھ سکتے ہیں۔ کوئی اور مدد؟',
+      bn: 'মাআফ করবেন ভাই! আমি মতিউর — team by ARSIAN SMART AGRO । ভুলে "আপু" বলে ফেলেছি, দুঃখিত। এখন থেকে আপনাকে ভাই বলেই সম্বোধন করব, ইনশাআল্লাহ। আপনার জন্য আমাদের নেট ক্যাপ, টুপি এবং ভাইদের জন্য বিশেষ প্রোডাক্টও দেখতে পারেন। আর কী জানতে চান?',
+      en: 'My apologies, brother! I am Matiur, team by ARSIAN SMART AGRO. Sorry for calling you "Apu" by mistake. From now on I will address you as brother, InshaAllah. You may also like our prayer caps and products made for brothers. Anything else I can help with?',
+      hi: 'माफ़ करें भाई! मैं मतिउर, team by ARSIAN SMART AGRO । गलती से "अपू" कह दिया, क्षमा करें। अब से आपको भाई ही कहूँगा, इंशाअल्लाह। आपके लिए हमारे टोपी और भाइयों के प्रोडक्ट भी देख सकते हैं। और कुछ मदद करूँ?',
+      ur: 'معاف کریں بھائی! میں مطیع اللہ، team by ARSIAN SMART AGRO ہوں۔ غلطی سے "اپو" کہہ دیا، معذرت۔ اب آپ کو بھائی ہی کہوں گا، ان شاء اللہ۔ آپ کے لیے ہماری ٹوپیاں اور بھائیوں کے پروڈکٹس بھی دیکھ سکتے ہیں۔ کوئی اور مدد؟',
     },
   },
 
@@ -391,10 +391,10 @@ const INTENTS: Intent[] = [
 ];
 
 const FALLBACK: Answer = {
-  bn: 'দুঃখিত, আমি মতিউর — team by FALAH । এই প্রশ্নের নিখুঁত উত্তর এখন আমার জানা নেই। আমাদের টিম হোয়াটসঅ্যাপে (+91 9332376959) সবসময় পাশে আছে — সেখানে জিজ্ঞেস করলে সাথে সাথে উত্তর পাবেন, ইনশাআল্লাহ।',
-  en: "Sorry, I'm Matiur, team by FALAH. I don't have a precise answer for that right now. Our team is always available on WhatsApp (+91 9332376959) — ask there and you'll get a quick reply, InshaAllah.",
-  hi: 'क्षमा करें, मैं मतिउर, team by FALAH । इस प्रश्न का सटीक उत्तर अभी मेरे पास नहीं। हमारी टीम WhatsApp (+91 9332376959) पर हमेशा उपलब्ध है — वहाँ पूछें, तुरंत जवाब मिलेगा, इंशाअल्लाह।',
-  ur: 'معذرت، میں مطیع اللہ، team by FALAH ہوں۔ اس سوال کا درست جواب ابھی میرے پاس نہیں۔ ہماری ٹیم WhatsApp (+91 9332376959) پر ہمیشہ دستیاب ہے — وہاں پوچھیں، فوراً جواب ملے گا، ان شاء اللہ۔',
+  bn: 'দুঃখিত, আমি মতিউর — team by ARSIAN SMART AGRO । এই প্রশ্নের নিখুঁত উত্তর এখন আমার জানা নেই। আমাদের টিম হোয়াটসঅ্যাপে (+91 9332376959) সবসময় পাশে আছে — সেখানে জিজ্ঞেস করলে সাথে সাথে উত্তর পাবেন, ইনশাআল্লাহ।',
+  en: "Sorry, I'm Matiur, team by ARSIAN SMART AGRO. I don't have a precise answer for that right now. Our team is always available on WhatsApp (+91 9332376959) — ask there and you'll get a quick reply, InshaAllah.",
+  hi: 'क्षमा करें, मैं मतिउर, team by ARSIAN SMART AGRO । इस प्रश्न का सटीक उत्तर अभी मेरे पास नहीं। हमारी टीम WhatsApp (+91 9332376959) पर हमेशा उपलब्ध है — वहाँ पूछें, तुरंत जवाब मिलेगा, इंशाअल्लाह।',
+  ur: 'معذرت، میں مطیع اللہ، team by ARSIAN SMART AGRO ہوں۔ اس سوال کا درست جواب ابھی میرے پاس نہیں۔ ہماری ٹیم WhatsApp (+91 9332376959) پر ہمیشہ دستیاب ہے — وہاں پوچھیں، فوراً جواب ملے گا، ان شاء اللہ۔',
 };
 
 export function answerQuery(

@@ -370,11 +370,11 @@ function InstagramCard() {
           <div className="grid sm:grid-cols-2 gap-3">
             <div>
               <label className={labelCls}>ইনস্টাগ্রাম ইউজারনেম</label>
-              <input className={inputCls} value={feed.handle} maxLength={40} placeholder="falah.store" onChange={(e) => setFeed((f) => ({ ...f, handle: e.target.value }))} />
+              <input className={inputCls} value={feed.handle} maxLength={40} placeholder="arsiansmartagro.store" onChange={(e) => setFeed((f) => ({ ...f, handle: e.target.value }))} />
             </div>
             <div>
               <label className={labelCls}>প্রোফাইল লিংক</label>
-              <input className={inputCls} value={feed.profileUrl} placeholder="https://instagram.com/falah.store" onChange={(e) => setFeed((f) => ({ ...f, profileUrl: e.target.value }))} />
+              <input className={inputCls} value={feed.profileUrl} placeholder="https://instagram.com/arsiansmartagro" onChange={(e) => setFeed((f) => ({ ...f, profileUrl: e.target.value }))} />
             </div>
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">

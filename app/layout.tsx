@@ -11,11 +11,11 @@ const OG_IMAGE =
   'https://images.pexels.com/photos/8526279/pexels-photo-8526279.jpeg?auto=compress&cs=tinysrgb&h=650&w=940';
 
 export const metadata: Metadata = {
-  title: 'FALAH — Modest Islamic Apparel | Kolkata',
+  title: 'ARSIAN SMART AGRO — Modest Islamic Apparel | Kolkata',
   description:
     'Premium modest Islamic apparel — abaya, borkha, khimar & hijab sets. Custom sizing, all-India delivery, wholesale orders. Based in Kolkata.',
   openGraph: {
-    title: 'FALAH — Modest Islamic Apparel | Kolkata',
+    title: 'ARSIAN SMART AGRO — Modest Islamic Apparel | Kolkata',
     description:
       'Premium abaya, borkha, khimar & hijab sets. Custom sizing, all-India delivery, wholesale orders.',
     type: 'website',
@@ -24,25 +24,23 @@ export const metadata: Metadata = {
         url: OG_IMAGE,
         width: 940,
         height: 650,
-        alt: 'FALAH — elegant modest apparel collection',
+        alt: 'ARSIAN SMART AGRO — elegant modest apparel collection',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'FALAH — Modest Islamic Apparel | Kolkata',
+    title: 'ARSIAN SMART AGRO — Modest Islamic Apparel | Kolkata',
     description:
       'Premium abaya, borkha, khimar & hijab sets. Custom sizing, all-India delivery, wholesale orders.',
     images: [OG_IMAGE],
   },
   icons: {
     icon: [
-      { url: '/favicon.ico', sizes: 'any' },
-      { url: '/icon-192.png', sizes: '192x192', type: 'image/png' },
-      { url: '/icon-512.png', sizes: '512x512', type: 'image/png' },
+      { url: '/1796572452911.jpg', sizes: 'any', type: 'image/jpeg' },
     ],
-    shortcut: '/favicon.ico',
-    apple: '/apple-touch-icon.png',
+    shortcut: '/1796572452911.jpg',
+    apple: '/1796572452911.jpg',
   },
   manifest: '/manifest.webmanifest',
 };

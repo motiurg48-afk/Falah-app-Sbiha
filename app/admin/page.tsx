@@ -574,11 +574,18 @@ export default function AdminPage() {
       `}</style>
       <header className="bg-[#0a0a0a] text-white sticky top-0 z-30 shadow-md border-b border-[#D4AF37]/20">
         <div className="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
-          <div className="falah-logo-badge rounded-xl px-3.5 py-2 inline-flex flex-col">
-            <h1 className="text-xl font-serif font-black tracking-wider falah-gold-text leading-none">FALAH Admin</h1>
-            <p className="text-[10px] uppercase tracking-widest font-semibold falah-gold-sub mt-1">
-              Orders & Products Dashboard
-            </p>
+          <div className="arsian-logo-badge rounded-xl p-1 inline-flex items-center gap-3 bg-white">
+            <img
+              src="/1796572452911.jpg"
+              alt="ARSIAN SMART AGRO"
+              className="h-14 w-20 rounded-lg object-cover object-[center_35%]"
+            />
+            <div className="pr-2">
+              <h1 className="text-sm font-bold text-[#123f42] leading-tight">ARSIAN SMART AGRO Admin</h1>
+              <p className="text-[10px] uppercase tracking-widest font-semibold text-[#8a6a12] mt-1">
+                Orders & Products Dashboard
+              </p>
+            </div>
           </div>
           <div className="flex items-center gap-3">
             <a href="/" className="text-xs text-gray-300 hover:text-white flex items-center gap-1.5">
@@ -938,7 +945,7 @@ export default function AdminPage() {
                         {(() => {
                           const wa = whatsappLink(
                             order.customer?.phone,
-                            `আসসালামু আলাইকুম ${order.customer?.name ?? ''}, FALAH থেকে বলছি। আপনার অর্ডার ${order.order_code ?? ''} (${order.product_title}) সম্পর্কে।`
+                            `আসসালামু আলাইকুম ${order.customer?.name ?? ''}, ARSIAN SMART AGRO থেকে বলছি। আপনার অর্ডার ${order.order_code ?? ''} (${order.product_title}) সম্পর্কে।`
                           );
                           return wa ? (
                             <a

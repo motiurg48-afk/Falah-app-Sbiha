@@ -82,10 +82,10 @@
 }
 
 @layer utilities {
-  .falah-logo {
+  .arsian-logo {
     background: transparent;
   }
-  .falah-gold-text {
+  .arsian-gold-text {
     background: linear-gradient(180deg, #FFE066 0%, #FFD700 45%, #D4AF37 100%);
     -webkit-background-clip: text;
     background-clip: text;
@@ -93,28 +93,28 @@
     color: transparent;
     text-shadow: 0 1px 1px rgba(0, 0, 0, 0.15);
   }
-  .falah-gold-sub {
+  .arsian-gold-sub {
     color: #D4AF37;
   }
-  .falah-gold-btn {
+  .arsian-gold-btn {
     background: rgba(212, 175, 55, 0.08);
     color: #D4AF37;
     border: 1px solid rgba(212, 175, 55, 0.4);
     transition: all 0.2s ease;
   }
-  .falah-gold-btn:hover {
+  .arsian-gold-btn:hover {
     background: rgba(212, 175, 55, 0.18);
     border-color: #D4AF37;
     color: #FFE066;
     box-shadow: 0 0 12px -2px rgba(212, 175, 55, 0.45);
   }
-  .falah-gold-icon-btn {
+  .arsian-gold-icon-btn {
     background: transparent;
     color: #D4AF37;
     border: 1px solid rgba(212, 175, 55, 0.35);
     transition: all 0.2s ease;
   }
-  .falah-gold-icon-btn:hover {
+  .arsian-gold-icon-btn:hover {
     background: rgba(212, 175, 55, 0.12);
     border-color: #D4AF37;
     color: #FFE066;

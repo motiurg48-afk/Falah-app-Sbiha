@@ -41,10 +41,10 @@ export const POLICY_TITLES: Record<PolicyKey, Record<Lang, string>> = {
 
 export const POLICY_CONTENT: Record<PolicyKey, Record<Lang, string>> = {
   about: {
-    bn: 'ফালাহ (FALAH) কলকাতার একটি প্রিমিয়াম মোডেস্ট ফ্যাশন ব্র্যান্ড। আমরা আরামদায়ক ও মার্জিত আবায়া, খিমার, বোরখা ও রেডি হিজাব তৈরি করি। কাস্টমাইজ সাইজ এবং সমগ্র ভারতে হোম ডেলিভারি সুবিধা রয়েছে।',
-    en: 'FALAH is an Indian-based modest fashion brand in Kolkata, built to make modest dressing effortless, elegant, and accessible. We offer Abayas, Khimars, Borkhas, and Ready Hijabs with custom measurements and all-India delivery.',
-    hi: 'फलाह (FALAH) कोलकाता आधारित एक प्रमुख मॉडेस्ट फैशन ब्रांड है। हम आरामदायक और सुरुचिपूर्ण अबाया, ख़िमार, बोरखा और हिजाब सेट प्रदान करते हैं।',
-    ur: 'فلاح کلکتہ میں واقع ایک بہترین مائنس فیشن برانڈ ہے۔ ہم آرام دہ اور خوبصورت عبایا، خمار، برقع اور حجاب سیٹ پیش کرتے ہیں۔',
+    bn: 'ARSIAN SMART AGRO কলকাতার একটি প্রিমিয়াম মোডেস্ট ফ্যাশন ব্র্যান্ড। আমরা আরামদায়ক ও মার্জিত আবায়া, খিমার, বোরখা ও রেডি হিজাব তৈরি করি। কাস্টমাইজ সাইজ এবং সমগ্র ভারতে হোম ডেলিভারি সুবিধা রয়েছে।',
+    en: 'ARSIAN SMART AGRO is an Indian-based modest fashion brand in Kolkata, built to make modest dressing effortless, elegant, and accessible. We offer Abayas, Khimars, Borkhas, and Ready Hijabs with custom measurements and all-India delivery.',
+    hi: 'ARSIAN SMART AGRO कोलकाता आधारित एक प्रमुख मॉडेस्ट फैशन ब्रांड है। हम आरामदायक और सुरुचिपूर्ण अबाया, ख़िमार, बोरखा और हिजाब सेट प्रदान करते हैं।',
+    ur: 'ARSIAN SMART AGRO کلکتہ میں واقع ایک بہترین مائنس فیشن برانڈ ہے۔ ہم آرام دہ اور خوبصورت عبایا، خمار، برقع اور حجاب سیٹ پیش کرتے ہیں۔',
   },
   terms: {
     bn: 'সমস্ত মূল্য ভারতীয় রুপি (₹)-এ দেওয়া। ওয়েবসাইট বা হোয়াটসঅ্যাপের (+91 9332376959) মাধ্যমে অর্ডার কনফার্ম করা যায়। ফোনপে, জিপে, ব্যাঙ্ক ট্রান্সফার এবং সিওডি সুবিধা রয়েছে। লাইটিং ও হাতের সেলাইয়ের কারণে হালকা রঙ বা মাপে সামান্য পার্থক্য হতে পারে।',

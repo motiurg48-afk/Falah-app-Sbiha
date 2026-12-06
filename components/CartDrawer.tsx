@@ -65,7 +65,7 @@ export default function CartDrawer({
                     {item.image ? (
                       <img src={item.image} alt={item.productTitle} className="w-full h-full object-cover" />
                     ) : (
-                      <span className="text-[9px] text-gray-300 font-bold">FALAH</span>
+                      <img src="/1796572452911.jpg" alt="ARSIAN SMART AGRO" className="h-full w-full object-cover object-center" />
                     )}
                   </div>
                   <div className="flex-1 min-w-0">

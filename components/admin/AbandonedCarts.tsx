@@ -43,7 +43,7 @@ function timeAgo(iso: string) {
 function recoveryMessage(c: AbandonedCart) {
   const lines = (c.items ?? []).map((i) => `- ${i.title ?? ''}${i.size ? ` (${i.size})` : ''} x${i.qty ?? 1}`).join('\n');
   const origin = typeof window !== 'undefined' ? window.location.origin : '';
-  return `আসসালামু আলাইকুম${c.name ? ` ${c.name}` : ''}!\n\nআপনি FALAH-এ কিছু পণ্য কার্টে রেখে গেছেন:\n${lines}\n\nমোট: ₹${c.subtotal}\n\nস্টক শেষ হওয়ার আগে অর্ডারটি সম্পন্ন করুন: ${origin}\nকোনো প্রশ্ন থাকলে এখানেই জানান।`;
+  return `আসসালামু আলাইকুম${c.name ? ` ${c.name}` : ''}!\n\nআপনি ARSIAN SMART AGRO-এ কিছু পণ্য কার্টে রেখে গেছেন:\n${lines}\n\nমোট: ₹${c.subtotal}\n\nস্টক শেষ হওয়ার আগে অর্ডারটি সম্পন্ন করুন: ${origin}\nকোনো প্রশ্ন থাকলে এখানেই জানান।`;
 }
 
 export default function AbandonedCarts() {

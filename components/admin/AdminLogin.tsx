@@ -105,7 +105,7 @@ export default function AdminLogin({ onAuthed }: { onAuthed: () => void }) {
               {mode === 'setup' ? <ShieldCheck size={24} /> : <Lock size={22} />}
             </div>
           </div>
-          <h1 className="text-xl font-serif font-bold falah-gold-text">FALAH Admin</h1>
+          <h1 className="text-xl font-serif font-bold arsian-gold-text">ARSIAN SMART AGRO Admin</h1>
           <p className="text-xs text-gray-400 mt-1.5 leading-relaxed">
             {mode === 'setup'
               ? 'প্রথমবার সেটআপ: আপনার অ্যাডমিন ইমেইল ও পাসওয়ার্ড তৈরি করুন'

@@ -82,8 +82,8 @@ import {
 
 const WHATSAPP_NUMBER = '919332376959';
 const WHATSAPP_SUPPORT_URL =
-  'https://wa.me/919332376959?text=Hello%20FALAH,%20I%20have%20an%20inquiry%20about%20your%20products';
-const ORDERS_STORAGE_KEY = 'falah_orders';
+  'https://wa.me/919332376959?text=Hello%20ARSIAN%20SMART%20AGRO,%20I%20have%20an%20inquiry%20about%20your%20products';
+const ORDERS_STORAGE_KEY = 'arsian_orders';
 
 function readFileAsDataUrl(file: File): Promise<string> {
   return new Promise((resolve, reject) => {
@@ -174,7 +174,7 @@ function buildWhatsAppOrderUrl(
   note?: string
 ) {
   const lines = [
-    `*New Order — FALAH*`,
+    `*New Order — ARSIAN SMART AGRO*`,
     ``,
     `Product: ${product.title}`,
     `Variant: ${variantName}`,
@@ -207,7 +207,7 @@ function LanguageSwitcher() {
     <div className="relative">
       <button
         onClick={() => setOpen((s) => !s)}
-        className="flex items-center gap-1.5 falah-gold-btn text-xs px-3.5 py-1.5 rounded-full font-bold"
+        className="flex items-center gap-1.5 arsian-gold-btn text-xs px-3.5 py-1.5 rounded-full font-bold"
         aria-haspopup="listbox"
         aria-expanded={open}
       >
@@ -279,7 +279,7 @@ function ProductGalleryModal({
   useEffect(() => {
     if (typeof window === 'undefined') return;
     pushUiLayer();
-    window.history.pushState({ falahProduct: true }, '');
+    window.history.pushState({ arsianProduct: true }, '');
     const onPop = () => {
       closedByBack.current = true;
       onClose();
@@ -359,7 +359,7 @@ function ProductGalleryModal({
             ) : (
               <div className="w-full h-full flex flex-col items-center justify-center text-gray-300 bg-gradient-to-br from-emerald-50 to-gray-100 rounded-lg">
                 <ImageOff size={36} />
-                <span className="text-xs text-gray-400 mt-2 font-semibold">FALAH</span>
+                <img src="/1796572452911.jpg" alt="ARSIAN SMART AGRO" className="h-full w-full object-cover object-center" />
               </div>
             )}
 
@@ -1033,24 +1033,25 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-4 sm:py-5 flex flex-col gap-3 md:flex-row md:justify-between md:items-center md:gap-6">
           <div className="flex justify-between items-center gap-4 md:gap-8">
             <div className="min-w-0 md:mr-6">
-              <div className="falah-logo inline-flex flex-col px-1">
-                <h1 className="text-2xl font-serif font-black tracking-wider falah-gold-text leading-none">FALAH</h1>
-                <p className="text-[10px] tracking-widest uppercase font-semibold falah-gold-sub mt-1">
-                  Premium Online Store
-                </p>
+              <div className="arsian-logo inline-flex items-center px-1">
+                <img
+                  src="/1796572452911.jpg"
+                  alt="ARSIAN SMART AGRO"
+                  className="h-16 w-24 rounded-lg bg-white object-cover object-[center_35%] shadow-sm"
+                />
               </div>
             </div>
             <div className="flex items-center gap-2.5 flex-shrink-0">
               <button
                 onClick={() => setShowWishlist(true)}
-                className="relative falah-gold-icon-btn p-2 rounded-full font-bold"
+                className="relative arsian-gold-icon-btn p-2 rounded-full font-bold"
                 aria-label={t('wishTitle')}
               >
                 <Heart size={16} />
               </button>
               <button
                 onClick={() => setShowCart(true)}
-                className={`relative falah-gold-icon-btn p-2 rounded-full font-bold ${
+                className={`relative arsian-gold-icon-btn p-2 rounded-full font-bold ${
                   addedPulse > 0 ? 'animate-bounce' : ''
                 }`}
                 aria-label={t('cartTitle')}
@@ -1068,14 +1069,14 @@ export default function HomePage() {
           <div className="flex items-center gap-2.5 flex-shrink-0 flex-wrap justify-end">
             <button
               onClick={() => setShowTracking(true)}
-              className="flex items-center gap-1.5 falah-gold-btn text-xs px-3.5 py-1.5 rounded-full font-bold"
+              className="flex items-center gap-1.5 arsian-gold-btn text-xs px-3.5 py-1.5 rounded-full font-bold"
             >
               <PackageSearch size={13} />
               <span>{t('trackBtn')}</span>
             </button>
             <button
               onClick={() => setShowMyAccount(true)}
-              className="flex items-center gap-1.5 falah-gold-btn text-xs px-3.5 py-1.5 rounded-full font-bold"
+              className="flex items-center gap-1.5 arsian-gold-btn text-xs px-3.5 py-1.5 rounded-full font-bold"
             >
               <User size={13} />
               <span>My Account</span>
@@ -1085,7 +1086,7 @@ export default function HomePage() {
               href={WHATSAPP_SUPPORT_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="hidden sm:flex items-center gap-1.5 falah-gold-btn text-xs px-3.5 py-1.5 rounded-full font-bold"
+              className="hidden sm:flex items-center gap-1.5 arsian-gold-btn text-xs px-3.5 py-1.5 rounded-full font-bold"
             >
               <PhoneCall size={13} />
               <span>{t('support')}</span>
@@ -1219,7 +1220,7 @@ export default function HomePage() {
                 ) : (
                   <div className="w-full h-full flex flex-col items-center justify-center text-gray-300 bg-gradient-to-br from-emerald-50 to-gray-100">
                     <ImageOff size={28} />
-                    <span className="text-[10px] text-gray-400 mt-1.5 font-semibold">FALAH</span>
+                    <img src="/1796572452911.jpg" alt="ARSIAN SMART AGRO" className="h-full w-full object-cover object-center" />
                   </div>
                 )}
                 {isBestSeller(product.id) && (
@@ -1337,8 +1338,12 @@ export default function HomePage() {
       <footer className="bg-emerald-950 text-emerald-100 py-10 px-4 mt-12">
         <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 text-sm">
           <div>
-            <div className="falah-logo-badge rounded-lg px-3 py-1.5 inline-block">
-              <h3 className="font-serif font-bold text-lg tracking-wider falah-gold-text leading-none">FALAH</h3>
+            <div className="arsian-logo-badge rounded-lg p-1 inline-block bg-white">
+              <img
+                src="/1796572452911.jpg"
+                alt="ARSIAN SMART AGRO"
+                className="h-20 w-28 rounded-md object-cover object-[center_35%]"
+              />
             </div>
             <p className="text-xs text-emerald-200 mt-2 leading-relaxed">{t('footerAbout')}</p>
           </div>
@@ -1378,7 +1383,7 @@ export default function HomePage() {
           </div>
         </div>
         <div className="max-w-7xl mx-auto mt-8 pt-6 border-t border-emerald-800 text-center text-[11px] text-emerald-300">
-          © {new Date().getFullYear()} FALAH • Premium Online Store • Kolkata
+          © {new Date().getFullYear()} ARSIAN SMART AGRO • Premium Online Store • Kolkata
         </div>
       </footer>
 

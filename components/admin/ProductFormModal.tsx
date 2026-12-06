@@ -1,6 +1,6 @@
 'use client';
 import React, { useState } from 'react';
-import { CheckCircle, Loader2, Pencil, Plus, X } from 'lucide-react';
+import { CheckCircle, Loader2, Pencil, Plus, Trash2, X } from 'lucide-react';
 import { createStoreProduct, updateStoreProduct, type StoreProduct } from '@/lib/catalog';
 import { parseOptionsText, serializeOptions, type CustomOptionGroup } from '@/lib/variant-engine';
 import ProductImageField from './ProductImageField';
@@ -11,6 +11,25 @@ type Props = {
   onClose: () => void;
   onSaved: () => void;
 };
+
+type ProductAttribute = {
+  name: string;
+  value: string;
+};
+
+function isProductAttribute(value: unknown): value is ProductAttribute {
+  if (typeof value !== 'object' || value === null) return false;
+  const item = value as Record<string, unknown>;
+  return typeof item.name === 'string' && typeof item.value === 'string';
+}
+
+function initialAttributes(p: StoreProduct | null): ProductAttribute[] {
+  if (!p || !Array.isArray(p.attributes)) return [];
+  return p.attributes.filter(isProductAttribute).map((attribute) => ({
+    name: attribute.name,
+    value: attribute.value,
+  }));
+}
 
 const field =
   'w-full border border-gray-200 rounded-md px-3 py-2 text-sm focus:outline-none focus:border-[#B8962E] focus:ring-2 focus:ring-[#D4AF37]/20 transition';
@@ -32,6 +51,7 @@ export default function ProductFormModal({ product, categories, onClose, onSaved
     fabric: product?.fabric ?? '',
     description: product?.description ?? '',
     images: initialImages(product),
+    attributes: initialAttributes(product),
     optionsText: serializeOptions(product?.customOptions as CustomOptionGroup[] | undefined),
   });
   const [error, setError] = useState('');
@@ -57,10 +77,14 @@ export default function ProductFormModal({ product, categories, onClose, onSaved
       return;
     }
     const customOptions = parseOptionsText(form.optionsText);
+    const attributes = form.attributes
+      .map((attribute) => ({ name: attribute.name.trim(), value: attribute.value.trim() }))
+      .filter((attribute) => attribute.name && attribute.value);
     const extra: Record<string, unknown> = {
       image: form.images[0] ?? null,
       images: form.images.length > 0 ? form.images : null,
       customOptions: customOptions.length > 0 ? customOptions : null,
+      attributes: attributes.length > 0 ? attributes : null,
     };
     const input = {
       title: form.title.trim(),
@@ -135,6 +159,55 @@ export default function ProductFormModal({ product, categories, onClose, onSaved
           <div>
             <label className="text-xs font-bold text-gray-700 block mb-1">Description</label>
             <textarea value={form.description} onChange={(e) => setForm({ ...form, description: e.target.value })} rows={2} className={`${field} resize-none`} placeholder="ছোট বিবরণ" />
+          </div>
+          <div>
+            <div className="flex items-center justify-between gap-3 mb-1">
+              <label className="text-xs font-bold text-gray-700">Product Attributes</label>
+              <button
+                type="button"
+                onClick={() => setForm((current) => ({ ...current, attributes: [...current.attributes, { name: '', value: '' }] }))}
+                className="text-[11px] font-bold text-[#8a6d1d] hover:text-[#5f4a12]"
+              >
+                + অ্যাট্রিবিউট যোগ করুন
+              </button>
+            </div>
+            <p className="text-[10px] text-gray-400 mb-2 leading-relaxed">
+              যেমন: Color — Black, Size — XL, Weight — 500g, Brand — ARSIAN SMART AGRO
+            </p>
+            {form.attributes.length > 0 && (
+              <div className="space-y-2">
+                {form.attributes.map((attribute, index) => (
+                  <div key={`attribute-${index}`} className="grid grid-cols-[1fr_1.4fr_auto] gap-2 items-center">
+                    <input
+                      value={attribute.name}
+                      onChange={(e) => setForm((current) => ({
+                        ...current,
+                        attributes: current.attributes.map((item, itemIndex) => itemIndex === index ? { ...item, name: e.target.value } : item),
+                      }))}
+                      className={field}
+                      placeholder="Attribute name"
+                    />
+                    <input
+                      value={attribute.value}
+                      onChange={(e) => setForm((current) => ({
+                        ...current,
+                        attributes: current.attributes.map((item, itemIndex) => itemIndex === index ? { ...item, value: e.target.value } : item),
+                      }))}
+                      className={field}
+                      placeholder="Value"
+                    />
+                    <button
+                      type="button"
+                      onClick={() => setForm((current) => ({ ...current, attributes: current.attributes.filter((_, itemIndex) => itemIndex !== index) }))}
+                      className="p-2 text-red-500 hover:bg-red-50 rounded-md transition"
+                      aria-label="Remove attribute"
+                    >
+                      <Trash2 size={15} />
+                    </button>
+                  </div>
+                ))}
+              </div>
+            )}
           </div>
           <div>
             <label className="text-xs font-bold text-gray-700 block mb-1">Custom Options (one group per line)</label>

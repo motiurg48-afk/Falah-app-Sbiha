@@ -246,6 +246,20 @@ function LanguageSwitcher() {
 
 const NON_SIZED_CATEGORY = /hijab|attar|perfume|accessor|tasbih|cap|topi|niqab/i;
 
+type ProductAttribute = {
+  name: string;
+  value: string;
+};
+
+function getProductAttributes(product: any): ProductAttribute[] {
+  if (!Array.isArray(product?.attributes)) return [];
+  return product.attributes.filter((attribute: unknown): attribute is ProductAttribute => {
+    if (typeof attribute !== 'object' || attribute === null) return false;
+    const item = attribute as Record<string, unknown>;
+    return typeof item.name === 'string' && typeof item.value === 'string' && item.name.trim() !== '' && item.value.trim() !== '';
+  });
+}
+
 function ProductGalleryModal({
   product,
   allProducts,
@@ -268,6 +282,7 @@ function ProductGalleryModal({
   const { t } = useLang();
   const { has: isWished, toggle: toggleWish } = useWishlist();
   const gallery = Array.from(new Set([product.image, ...(product.images ?? [])].filter(Boolean))) as string[];
+  const attributes = getProductAttributes(product);
   const [active, setActive] = useState(0);
   const [fading, setFading] = useState(false);
   const [lightboxOpen, setLightboxOpen] = useState(false);
@@ -454,6 +469,20 @@ function ProductGalleryModal({
           <ProductOffers productId={product.id} category={product.category} flash={flash} bundles={bundles} />
 
           <TranslatedText text={product.description} fallback={t('defaultDesc')} className="text-sm text-gray-600 leading-relaxed" />
+
+          {attributes.length > 0 && (
+            <div className="rounded-xl border border-emerald-100 bg-emerald-50/50 p-3">
+              <h4 className="text-xs font-bold uppercase tracking-wide text-emerald-900 mb-2">Product Attributes</h4>
+              <dl className="grid grid-cols-2 gap-x-4 gap-y-2">
+                {attributes.map((attribute) => (
+                  <div key={`${attribute.name}-${attribute.value}`}>
+                    <dt className="text-[10px] font-semibold text-gray-500">{attribute.name}</dt>
+                    <dd className="text-xs font-bold text-gray-800 break-words">{attribute.value}</dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+          )}
 
           {product.fabric && (
             <p className="text-xs text-emerald-800 font-semibold">

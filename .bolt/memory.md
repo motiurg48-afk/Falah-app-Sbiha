@@ -2,9 +2,10 @@
 
 ## Product intent & audience
 
-- Next.js (App Router) agro-tech application rebranded from "Falah" to **ARSIAN SMART AGRO** (applied across header, footer, admin panel, favicon, chat, WhatsApp messages, invoices, and all language variants).
-- Features include: customer/admin chat, WhatsApp messaging integration, invoice generation, admin panel, connection-client flow (likely device/config onboarding).
-- UI copy exists in multiple languages, including Bengali; brand strings must be updated consistently across all language files.
+- Next.js (App Router) agro-tech application branded **ARSIAN SMART AGRO** (applied across header, footer, admin panel, favicon, chat, WhatsApp messages, invoices, and all language variants).
+- Features: customer/admin chat, WhatsApp messaging, invoice generation, admin panel with product upload, connection-client onboarding flow.
+- Products support custom attributes (name–value pairs) defined at upload time and shown to customers on product detail pages.
+- UI copy exists in multiple languages including Bengali; brand/feature strings must stay consistent across language files.
 
 ## Brand personality & voice
 
@@ -12,16 +13,18 @@
 
 ## Visual design & UX direction
 
-- Custom user-supplied logo image used in header, footer, admin panel, favicon, and placeholder (empty-state) images; use Lucide icons for other logos per `.bolt/prompt`.
-- Stack: Tailwind + shadcn/ui per template; keep placeholder image slots backed by the brand logo.
+- Custom user-supplied logo used in header, footer, admin panel, favicon, and empty-state placeholders; Lucide icons for other logos.
+- Stack: Tailwind + shadcn/ui; admin product form places the repeatable attribute (name–value) inputs after the image section.
 
 ## Decisions, constraints & rationale
 
-- Connection client was being initialized at page-generation time with empty configuration; refactored to lazily initialize at usage time to unblock production build.
-- Rebrand was a global find/replace plus localized message/invoice copy updates; verified via type-check and production build (both passing).
+- Product attributes stored as name–value pairs inside the existing product `data` field rather than a new table — avoids schema migration.
+- Attributes are added dynamically (multiple entries) in the admin upload form; customer side renders them in product details.
+- Connection client initializes lazily at usage time (not at page-generation) to unblock production build.
+- Changes validated via type-check + production build; a null-check fix was needed when wiring attributes.
 
 ## Open questions & assumptions
 
-- Exact language set for localization (Bengali confirmed; others unspecified).
-- Source of WhatsApp/templates and chat backend not yet captured in memory.
-- No persistent store for brand assets noted; logo file location not recorded.
+- Full localization language set unknown (Bengali confirmed).
+- WhatsApp/chat backend source not captured; logo asset file location not recorded.
+- Whether attributes need filtering/search or per-language values is undecided.

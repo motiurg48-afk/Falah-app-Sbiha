@@ -143,7 +143,7 @@ export default function FloatingWidgets({ catalog }: { catalog?: ProductInfo[] }
   const quick = [t('chatQ1'), t('chatQ2'), t('chatQ3'), t('chatQ4'), t('chatQ5')];
 
   return (
-    <div className="fixed bottom-4 right-4 z-[60] flex flex-col items-end gap-2.5">
+    <div className="fixed bottom-20 md:bottom-4 right-4 z-[60] flex flex-col items-end gap-2.5">
       {chatOpen && (
         <div className="bg-white rounded-2xl shadow-2xl border border-gray-200 w-[300px] sm:w-[340px] overflow-hidden flex flex-col" style={{ height: '430px' }}>
           <div className="bg-gradient-to-r from-[#0d0d0d] to-[#1a1608] text-white px-4 py-3 flex justify-between items-center border-b border-[#D4AF37]/40">

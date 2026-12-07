@@ -1,5 +1,5 @@
 'use client';
-import React, { useState, useRef } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { Search, Mic, MicOff, Image, X, Loader2 } from 'lucide-react';
 import { useLang } from '@/lib/i18n';
 
@@ -10,6 +10,8 @@ interface VoiceImageSearchProps {
 
 export default function VoiceImageSearch({ searchQuery, setSearchQuery }: VoiceImageSearchProps) {
   const { t } = useLang();
+  const searchSectionRef = useRef<HTMLDivElement>(null);
+  const searchInputRef = useRef<HTMLInputElement>(null);
   const [listening, setListening] = useState(false);
   const [searchMode, setSearchMode] = useState<'text' | 'voice' | 'image'>('text');
   const [imagePreview, setImagePreview] = useState<string | null>(null);
@@ -99,10 +101,20 @@ export default function VoiceImageSearch({ searchQuery, setSearchQuery }: VoiceI
     if (imageInputRef.current) imageInputRef.current.value = '';
   };
 
+  useEffect(() => {
+    const section = searchSectionRef.current;
+    const input = searchInputRef.current;
+    if (section && input) {
+      section.id = 'product-search';
+      input.id = 'product-search-input';
+    }
+  }, []);
+
   return (
-    <div className="relative flex items-center gap-1 bg-white border border-gray-200 rounded-xl shadow-sm px-3 py-2 focus-within:border-emerald-600 focus-within:ring-2 focus-within:ring-emerald-100 transition">
+    <div ref={searchSectionRef} className="relative flex items-center gap-1 bg-white border border-gray-200 rounded-xl shadow-sm px-3 py-2 focus-within:border-emerald-600 focus-within:ring-2 focus-within:ring-emerald-100 transition">
       <Search size={16} className="text-gray-400 shrink-0" />
       <input
+        ref={searchInputRef}
         type="text"
         value={searchQuery}
         onChange={(e) => setSearchQuery(e.target.value)}

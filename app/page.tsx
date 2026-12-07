@@ -11,6 +11,7 @@ import CartDrawer from '@/components/CartDrawer';
 import WishlistModal from '@/components/WishlistModal';
 import { saveOrderToDb, uploadDesignSample, fetchPromoCodes, fetchBestSellers, type PromoCode } from '@/lib/supabase';
 import FloatingWidgets from '@/components/FloatingWidgets';
+import { BottomNav, InfoDrawer } from '@/components/BottomNav';
 import { useInvoiceGenerator, getServiceCharge, serviceChargeLabel, type InvoiceData } from '@/lib/invoice';
 import PolicyModal from '@/components/PolicyModal';
 import TranslatedText from '@/components/TranslatedText';
@@ -68,6 +69,7 @@ import {
   Copy,
   Upload,
   LayoutGrid,
+  Menu,
   Star,
   Award,
   PackageSearch,
@@ -674,6 +676,7 @@ export default function HomePage() {
   const [showTracking, setShowTracking] = useState(false);
   const [showLogin, setShowLogin] = useState(false);
   const [showMyAccount, setShowMyAccount] = useState(false);
+  const [showInfoDrawer, setShowInfoDrawer] = useState(false);
   const [giftWrap, setGiftWrap] = useState(false);
   const [giftNote, setGiftNote] = useState('');
   const [address, setAddress] = useState({ state: '', district: '', policeStation: '', area: '', pincode: '', landmark: '' });
@@ -1052,7 +1055,7 @@ export default function HomePage() {
   };
 
   return (
-    <div className="min-h-screen bg-gray-50 text-gray-900 font-sans">
+    <div className="min-h-screen bg-gray-50 text-gray-900 font-sans pb-16 md:pb-0">
       <div className="bg-[#111111] text-[#E8D48B] text-xs text-center py-2.5 px-4 font-medium flex justify-center items-center gap-2 border-b border-[#D4AF37]/20">
         <Truck size={14} className="text-[#D4AF37]" />
         <span>{announcement || t('announce')}</span>
@@ -1096,6 +1099,13 @@ export default function HomePage() {
             </div>
           </div>
           <div className="flex items-center gap-2.5 flex-shrink-0 flex-wrap justify-end">
+            <button
+              onClick={() => setShowInfoDrawer(true)}
+              className="hidden md:flex items-center gap-1.5 arsian-gold-btn text-xs px-3.5 py-1.5 rounded-full font-bold"
+            >
+              <Menu size={13} />
+              <span>{t('navMenu')}</span>
+            </button>
             <button
               onClick={() => setShowTracking(true)}
               className="flex items-center gap-1.5 arsian-gold-btn text-xs px-3.5 py-1.5 rounded-full font-bold"
@@ -1464,6 +1474,40 @@ export default function HomePage() {
       />
 
       <FloatingWidgets catalog={products} />
+      <BottomNav
+        onMenu={() => setShowInfoDrawer(true)}
+        onHome={() => {
+          setActiveCategory('all');
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }}
+        onAccount={() => setShowMyAccount(true)}
+        onSearch={() => {
+          document.getElementById('product-search')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          document.getElementById('product-search-input')?.focus({ preventScroll: true });
+        }}
+      />
+      <InfoDrawer
+        open={showInfoDrawer}
+        onClose={() => setShowInfoDrawer(false)}
+        categories={[...CATEGORIES]}
+        onSelectCategory={(cat) => {
+          setActiveCategory(cat);
+          setShowInfoDrawer(false);
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }}
+        onTrack={() => {
+          setShowInfoDrawer(false);
+          setShowTracking(true);
+        }}
+        onReturns={() => {
+          setShowInfoDrawer(false);
+          setShowReturns(true);
+        }}
+        onPolicies={() => {
+          setShowInfoDrawer(false);
+          setShowPolicies(true);
+        }}
+      />
       <PushNotificationPrompt />
 
       <AbandonedCartReminder

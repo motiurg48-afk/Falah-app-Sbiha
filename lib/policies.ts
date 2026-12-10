@@ -41,10 +41,10 @@ export const POLICY_TITLES: Record<PolicyKey, Record<Lang, string>> = {
 
 export const POLICY_CONTENT: Record<PolicyKey, Record<Lang, string>> = {
   about: {
-    bn: 'ARSIAN SMART AGRO কলকাতার একটি প্রিমিয়াম মোডেস্ট ফ্যাশন ব্র্যান্ড। আমরা আরামদায়ক ও মার্জিত আবায়া, খিমার, বোরখা ও রেডি হিজাব তৈরি করি। কাস্টমাইজ সাইজ এবং সমগ্র ভারতে হোম ডেলিভারি সুবিধা রয়েছে।',
-    en: 'ARSIAN SMART AGRO is an Indian-based modest fashion brand in Kolkata, built to make modest dressing effortless, elegant, and accessible. We offer Abayas, Khimars, Borkhas, and Ready Hijabs with custom measurements and all-India delivery.',
-    hi: 'ARSIAN SMART AGRO कोलकाता आधारित एक प्रमुख मॉडेस्ट फैशन ब्रांड है। हम आरामदायक और सुरुचिपूर्ण अबाया, ख़िमार, बोरखा और हिजाब सेट प्रदान करते हैं।',
-    ur: 'ARSIAN SMART AGRO کلکتہ میں واقع ایک بہترین مائنس فیشن برانڈ ہے۔ ہم آرام دہ اور خوبصورت عبایا، خمار، برقع اور حجاب سیٹ پیش کرتے ہیں۔',
+    bn: 'ARSIAN SMART AGRO কলকাতা ভিত্তিক একটি স্মার্ট ফার্মিং, হাঁস-মুরগি পালন ও এগ্রিকালচার প্ল্যাটফর্ম। আমরা মানসম্মত ফিড, কৃষি উপকরণ, খামার সরঞ্জাম ও এগ্রো পণ্য সরবরাহ করি। কাস্টম প্যাক ও ওজন সুবিধা এবং কলকাতা ও পশ্চিমবঙ্গসহ নির্ভরযোগ্য ডেলিভারি রয়েছে।',
+    en: 'ARSIAN SMART AGRO is a Kolkata-based smart farming, poultry and agriculture platform. We supply quality feed, farming inputs, farm equipment and agro products with custom pack and weight options and dependable delivery across Kolkata and West Bengal.',
+    hi: 'ARSIAN SMART AGRO कोलकाता आधारित स्मार्ट फार्मिंग, पोल्ट्री और कृषि प्लेटफॉर्म है। हम गुणवत्तापूर्ण फीड, कृषि इनपुट, फार्म उपकरण और एग्रो उत्पादों की आपूर्ति करते हैं, जिसमें कस्टम पैक और वजन की सुविधा तथा कोलकाता और पश्चिम बंगाल में भरोसेमंद डिलीवरी है।',
+    ur: 'ARSIAN SMART AGRO کولکتہ میں واقع ایک اسمارٹ فارمنگ، پولٹری اور ایگریکلچر پلیٹ فارم ہے۔ ہم معیاری فیڈ، زرعی سامان، فارم کا سامان اور ایگرو مصنوعات فراہم کرتے ہیں، جن میں کسٹم پیک اور وزن کی سہولت اور کولکتہ و مغربی بنگال میں قابل اعتماد ڈیلیوری دستیاب ہے۔',
   },
   terms: {
     bn: 'সমস্ত মূল্য ভারতীয় রুপি (₹)-এ দেওয়া। ওয়েবসাইট বা হোয়াটসঅ্যাপের (+91 9239030490) মাধ্যমে অর্ডার কনফার্ম করা যায়। ফোনপে, জিপে, ব্যাঙ্ক ট্রান্সফার এবং সিওডি সুবিধা রয়েছে। লাইটিং ও হাতের সেলাইয়ের কারণে হালকা রঙ বা মাপে সামান্য পার্থক্য হতে পারে।',

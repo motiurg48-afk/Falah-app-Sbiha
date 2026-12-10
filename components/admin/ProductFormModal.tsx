@@ -125,7 +125,7 @@ export default function ProductFormModal({ product, categories, onClose, onSaved
           <ProductImageField images={form.images} onChange={(images) => setForm((f) => ({ ...f, images }))} />
           <div>
             <label className="text-xs font-bold text-gray-700 block mb-1">Title *</label>
-            <input value={form.title} onChange={(e) => setForm({ ...form, title: e.target.value })} className={field} placeholder="e.g. SM 102 - Premium Abaya Set" />
+            <input value={form.title} onChange={(e) => setForm({ ...form, title: e.target.value })} className={field} placeholder="যেমন: লেয়ার ফিড - 25 কেজি প্যাক" />
           </div>
           <div className="grid grid-cols-2 gap-3">
             <div>
@@ -138,7 +138,7 @@ export default function ProductFormModal({ product, categories, onClose, onSaved
             </div>
             <div>
               <label className="text-xs font-bold text-gray-700 block mb-1">Fabric</label>
-              <input value={form.fabric} onChange={(e) => setForm({ ...form, fabric: e.target.value })} className={field} placeholder="e.g. Almas" />
+              <input value={form.fabric} onChange={(e) => setForm({ ...form, fabric: e.target.value })} className={field} placeholder="যেমন: লেয়ার ফিড" />
             </div>
           </div>
           <div className="grid grid-cols-3 gap-3">
@@ -172,7 +172,7 @@ export default function ProductFormModal({ product, categories, onClose, onSaved
               </button>
             </div>
             <p className="text-[10px] text-gray-400 mb-2 leading-relaxed">
-              যেমন: Color — Black, Size — XL, Weight — 500g, Brand — ARSIAN SMART AGRO
+              যেমন: জাত/Breed — Broiler, ওজন/Weight — 2kg, প্যাক সাইজ/Pack Size — 25kg, বয়স/Age — 30 দিন, ব্যাচ/Batch — B-101
             </p>
             {form.attributes.length > 0 && (
               <div className="space-y-2">

@@ -122,7 +122,7 @@ type OrderRecord = {
 };
 
 const PAYMENT_DETAILS = {
-  upiNumber: '+91 9332376959',
+  upiNumber: '+91 9239030490',
   bankName: 'Punjab National Bank',
   accountHolder: 'Sultana Parvin',
   accountNumber: '6705000100126552',
@@ -474,7 +474,7 @@ function ProductGalleryModal({
 
           {attributes.length > 0 && (
             <div className="rounded-xl border border-emerald-100 bg-emerald-50/50 p-3">
-              <h4 className="text-xs font-bold uppercase tracking-wide text-emerald-900 mb-2">Product Attributes</h4>
+              <h4 className="text-xs font-bold uppercase tracking-wide text-emerald-900 mb-2">{t('productAttributes')}</h4>
               <dl className="grid grid-cols-2 gap-x-4 gap-y-2">
                 {attributes.map((attribute) => (
                   <div key={`${attribute.name}-${attribute.value}`}>
@@ -1429,7 +1429,7 @@ export default function HomePage() {
           </div>
         </div>
         <div className="max-w-7xl mx-auto mt-8 pt-6 border-t border-emerald-800 text-center text-[11px] text-emerald-300">
-          © {new Date().getFullYear()} ARSIAN SMART AGRO • Premium Online Store • Kolkata
+          © {new Date().getFullYear()} ARSIAN SMART AGRO • Smart Farming & Agro Store • Kolkata
         </div>
       </footer>
 

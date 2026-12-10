@@ -118,7 +118,7 @@ export default function VoiceImageSearch({ searchQuery, setSearchQuery }: VoiceI
         type="text"
         value={searchQuery}
         onChange={(e) => setSearchQuery(e.target.value)}
-        placeholder="Search by name, fabric, or style..."
+        placeholder={t('searchPlaceholder')}
         className="flex-1 min-w-0 border-none outline-none text-sm bg-transparent text-gray-800 placeholder:text-gray-400"
       />
       {processing && (

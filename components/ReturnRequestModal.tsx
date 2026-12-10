@@ -5,7 +5,7 @@ import { useLang } from '@/lib/i18n';
 import { submitReturnRequest } from '@/lib/supabase';
 
 const WHATSAPP_SUPPORT_URL =
-  'https://wa.me/919332376959?text=Hello%20ARSIAN%20SMART%20AGRO,%20I%20have%20a%20return%2Freplacement%20request%20with%20my%20unboxing%20video';
+  'https://wa.me/919239030490?text=Hello%20ARSIAN%20SMART%20AGRO,%20I%20have%20a%20return%2Freplacement%20request%20with%20my%20unboxing%20video';
 
 export default function ReturnRequestModal({ onClose }: { onClose: () => void }) {
   const { t } = useLang();
@@ -81,7 +81,7 @@ export default function ReturnRequestModal({ onClose }: { onClose: () => void })
               rel="noopener noreferrer"
               className="block w-full bg-green-500 hover:bg-green-600 text-white font-bold py-2.5 rounded-lg text-sm transition"
             >
-              WhatsApp (+91 9332376959)
+              WhatsApp (+91 9239030490)
             </a>
             <button
               onClick={onClose}

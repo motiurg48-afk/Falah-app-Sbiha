@@ -82,9 +82,9 @@ import {
   User,
 } from 'lucide-react';
 
-const WHATSAPP_NUMBER = '919332376959';
+const WHATSAPP_NUMBER = '919239030490';
 const WHATSAPP_SUPPORT_URL =
-  'https://wa.me/919332376959?text=Hello%20ARSIAN%20SMART%20AGRO,%20I%20have%20an%20inquiry%20about%20your%20products';
+  'https://wa.me/919239030490?text=Hello%20ARSIAN%20SMART%20AGRO,%20I%20have%20an%20inquiry%20about%20your%20products';
 const ORDERS_STORAGE_KEY = 'arsian_orders';
 
 function readFileAsDataUrl(file: File): Promise<string> {
@@ -209,7 +209,7 @@ function LanguageSwitcher() {
     <div className="relative">
       <button
         onClick={() => setOpen((s) => !s)}
-        className="flex items-center gap-1.5 arsian-gold-btn text-xs px-3.5 py-1.5 rounded-full font-bold"
+        className="flex items-center gap-1.5 bg-white text-emerald-900 border border-emerald-200 hover:bg-emerald-50 hover:border-emerald-500 text-xs px-3.5 py-1.5 rounded-full font-bold transition whitespace-nowrap shrink-0"
         aria-haspopup="listbox"
         aria-expanded={open}
       >
@@ -1056,34 +1056,34 @@ export default function HomePage() {
 
   return (
     <div className="min-h-screen bg-gray-50 text-gray-900 font-sans pb-16 md:pb-0">
-      <div className="bg-[#111111] text-[#E8D48B] text-xs text-center py-2.5 px-4 font-medium flex justify-center items-center gap-2 border-b border-[#D4AF37]/20">
+      <div className="bg-white text-emerald-900 text-xs text-center py-2.5 px-4 font-medium flex justify-center items-center gap-2 border-b border-emerald-100">
         <Truck size={14} className="text-[#D4AF37]" />
         <span>{announcement || t('announce')}</span>
       </div>
 
-      <header className="bg-[#0d0d0d] border-b border-[#D4AF37]/30 sticky top-0 z-40 shadow-lg">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-4 sm:py-5 flex flex-col gap-3 md:flex-row md:justify-between md:items-center md:gap-6">
+      <header className="bg-white border-b border-emerald-100 sticky top-0 z-40 shadow-md">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-3 sm:py-4 flex flex-col gap-4 md:flex-row md:justify-between md:items-center md:gap-6">
           <div className="flex justify-between items-center gap-4 md:gap-8">
             <div className="min-w-0 md:mr-6">
               <div className="arsian-logo inline-flex items-center px-1">
                 <img
                   src="/1796572452911.jpg"
                   alt="ARSIAN SMART AGRO"
-                  className="h-16 w-24 rounded-lg bg-white object-cover object-[center_35%] shadow-sm"
+                  className="h-28 w-36 rounded-lg bg-white object-contain shadow-sm"
                 />
               </div>
             </div>
             <div className="flex items-center gap-2.5 flex-shrink-0">
               <button
                 onClick={() => setShowWishlist(true)}
-                className="relative arsian-gold-icon-btn p-2 rounded-full font-bold"
+                className="relative bg-white text-emerald-900 border border-emerald-200 hover:bg-emerald-50 hover:border-emerald-500 p-2 rounded-full font-bold transition"
                 aria-label={t('wishTitle')}
               >
                 <Heart size={16} />
               </button>
               <button
                 onClick={() => setShowCart(true)}
-                className={`relative arsian-gold-icon-btn p-2 rounded-full font-bold ${
+                className={`relative bg-white text-emerald-900 border border-emerald-200 hover:bg-emerald-50 hover:border-emerald-500 p-2 rounded-full font-bold transition ${
                   addedPulse > 0 ? 'animate-bounce' : ''
                 }`}
                 aria-label={t('cartTitle')}
@@ -1098,24 +1098,24 @@ export default function HomePage() {
               </button>
             </div>
           </div>
-          <div className="flex items-center gap-2.5 flex-shrink-0 flex-wrap justify-end">
+          <div className="w-full md:w-auto flex items-center gap-2.5 flex-nowrap overflow-x-auto justify-start md:justify-end pb-1 md:pb-0" style={{ scrollbarWidth: 'none' }}>
             <button
               onClick={() => setShowInfoDrawer(true)}
-              className="hidden md:flex items-center gap-1.5 arsian-gold-btn text-xs px-3.5 py-1.5 rounded-full font-bold"
+              className="hidden md:flex items-center gap-1.5 bg-white text-emerald-900 border border-emerald-200 hover:bg-emerald-50 hover:border-emerald-500 text-xs px-3.5 py-1.5 rounded-full font-bold transition whitespace-nowrap shrink-0"
             >
               <Menu size={13} />
               <span>{t('navMenu')}</span>
             </button>
             <button
               onClick={() => setShowTracking(true)}
-              className="flex items-center gap-1.5 arsian-gold-btn text-xs px-3.5 py-1.5 rounded-full font-bold"
+              className="flex items-center gap-1.5 bg-white text-emerald-900 border border-emerald-200 hover:bg-emerald-50 hover:border-emerald-500 text-xs px-3.5 py-1.5 rounded-full font-bold transition whitespace-nowrap shrink-0"
             >
               <PackageSearch size={13} />
               <span>{t('trackBtn')}</span>
             </button>
             <button
               onClick={() => setShowMyAccount(true)}
-              className="flex items-center gap-1.5 arsian-gold-btn text-xs px-3.5 py-1.5 rounded-full font-bold"
+              className="flex items-center gap-1.5 bg-white text-emerald-900 border border-emerald-200 hover:bg-emerald-50 hover:border-emerald-500 text-xs px-3.5 py-1.5 rounded-full font-bold transition whitespace-nowrap shrink-0"
             >
               <User size={13} />
               <span>My Account</span>
@@ -1125,7 +1125,7 @@ export default function HomePage() {
               href={WHATSAPP_SUPPORT_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="hidden sm:flex items-center gap-1.5 arsian-gold-btn text-xs px-3.5 py-1.5 rounded-full font-bold"
+              className="hidden sm:flex items-center gap-1.5 bg-white text-emerald-900 border border-emerald-200 hover:bg-emerald-50 hover:border-emerald-500 text-xs px-3.5 py-1.5 rounded-full font-bold transition whitespace-nowrap shrink-0"
             >
               <PhoneCall size={13} />
               <span>{t('support')}</span>
@@ -1381,14 +1381,21 @@ export default function HomePage() {
               <img
                 src="/1796572452911.jpg"
                 alt="ARSIAN SMART AGRO"
-                className="h-20 w-28 rounded-md object-cover object-[center_35%]"
+                className="h-24 w-32 rounded-md object-contain"
               />
             </div>
             <p className="text-xs text-emerald-200 mt-2 leading-relaxed">{t('footerAbout')}</p>
           </div>
           <div>
             <h4 className="font-bold text-white mb-2">{t('footerContact')}</h4>
-            <p className="text-xs text-emerald-200">{t('footerWhatsApp')}</p>
+            <a
+              href={WHATSAPP_SUPPORT_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-xs text-emerald-200 hover:text-white transition"
+            >
+              {t('footerWhatsApp')}
+            </a>
             <p className="text-xs text-emerald-200 mt-1">{t('footerLocation')}</p>
             <button
               onClick={() => setShowPolicies(true)}

@@ -7,7 +7,7 @@ import { answerQuery, findProductInText, type ProductInfo } from '@/lib/matiur-b
 import { supabase } from '@/lib/supabase';
 import catalogJson from '@/data/products.json';
 
-const WHATSAPP = '919332376959';
+const WHATSAPP = '919239030490';
 const WA_URL = `https://wa.me/${WHATSAPP}?text=Hello%20ARSIAN%20SMART%20AGRO,%20I%20need%20help`;
 
 type Msg = { from: 'bot' | 'user'; text: string };

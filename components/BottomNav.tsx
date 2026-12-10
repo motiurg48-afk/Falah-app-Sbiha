@@ -4,7 +4,7 @@ import { Menu, Home, User, Search, X, MessageCircle, MapPin, PackageSearch, Refr
 import { useLang } from '@/lib/i18n';
 import { POLICY_CONTENT, POLICY_TITLES } from '@/lib/policies';
 
-const WHATSAPP_URL = 'https://wa.me/919332376959';
+const WHATSAPP_URL = 'https://wa.me/919239030490';
 
 export function BottomNav({
   onMenu,
@@ -77,7 +77,7 @@ export function InfoDrawer({
             <img
               src="/1796572452911.jpg"
               alt="ARSIAN SMART AGRO"
-              className="h-11 w-16 rounded-lg bg-white object-cover object-[center_35%] shadow-sm flex-shrink-0"
+              className="h-16 w-20 rounded-lg bg-white object-contain shadow-sm flex-shrink-0"
             />
             <span className="text-sm font-extrabold tracking-wide text-[#F3E7BE] truncate">ARSIAN SMART AGRO</span>
           </div>

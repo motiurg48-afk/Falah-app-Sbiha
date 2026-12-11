@@ -39,6 +39,7 @@ import {
 import { supabase, fetchReturnRequests, fetchDbOrders, fetchPromoCodes, createPromoCode, fetchFaqs, createFaq, updateFaq, deleteFaq, fetchChatLogs, fetchCategories, createCategory, updateCategory, deleteCategory, type DbOrder, type PromoCode, type Faq, type ChatLog, type Category } from '@/lib/supabase';
 import { useInvoiceGenerator, buildAdminInvoice } from '@/lib/invoice';
 import { playChime } from '@/lib/chime';
+import { AGRO_CATEGORIES } from '@/lib/categories';
 import AdminLogin from '@/components/admin/AdminLogin';
 import AccountSettings from '@/components/admin/AccountSettings';
 import BannerManager from '@/components/admin/BannerManager';
@@ -552,7 +553,7 @@ export default function AdminPage() {
   const categoryNames = Array.from(
     new Set([
       ...categories.filter((c) => !c.parent_id).map((c) => c.name),
-      'Abaya', 'Abaya Set', 'Hijab', 'Khimar Set', 'Cotton Borkha', 'Fashion', 'Accessories', 'Books', 'Gadgets', 'Home Essentials',
+      ...AGRO_CATEGORIES,
     ])
   );
 
@@ -1532,7 +1533,7 @@ export default function AdminPage() {
                   <input
                     value={catName}
                     onChange={(e) => setCatName(e.target.value)}
-                    placeholder="e.g. Premium Abaya"
+                    placeholder="যেমন: পোল্ট্রি ফিড"
                     className="w-full border border-gray-200 rounded-md px-3 py-2 text-sm focus:outline-none focus:border-emerald-600"
                   />
                 </div>

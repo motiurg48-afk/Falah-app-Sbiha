@@ -32,6 +32,7 @@ const bn: Translations = {
   starting: '(শুরু)',
   orderBtn: 'অর্ডার করুন',
   cat_Abaya: 'ফিড ও পশুখাদ্য', cat_AbayaSet: 'হাঁস-মুরগি পালন', cat_Hijab: 'কৃষি উপকরণ', cat_KhimarSet: 'খামার সরঞ্জাম', cat_CottonBorkha: 'প্যাকেজড এগ্রো পণ্য', cat_Fashion: 'বীজ ও চারা', cat_Accessories: 'সাপ্লিমেন্ট', cat_Books: 'কৃষি বই', cat_Gadgets: 'ফার্ম গ্যাজেটস', cat_HomeEssentials: 'অন্যান্য',
+  cat_FeedFodder: 'ফিড ও পশুখাদ্য', cat_Poultry: 'হাঁস-মুরগি পালন', cat_AgroInputs: 'কৃষি উপকরণ', cat_FarmEquipment: 'খামার সরঞ্জাম', cat_SeedsSaplings: 'বীজ ও চারা', cat_Supplements: 'সাপ্লিমেন্ট', cat_AgriBooks: 'কৃষি বই', cat_FarmGadgets: 'ফার্ম গ্যাজেটস', cat_PackagedAgro: 'প্যাকেজড এগ্রো পণ্য', cat_OtherEssentials: 'অন্যান্য',
   ckFabric: 'পণ্যের ধরন নির্বাচন করুন',
   ckSize: 'প্যাক সাইজ নির্বাচন করুন',
   ckPriceVariant: 'মূল্য / প্যাক ভ্যারিয়েন্ট',
@@ -295,6 +296,7 @@ const en: Translations = {
   starting: '(from)',
   orderBtn: 'Order Now',
   cat_Abaya: 'Feed & Animal Nutrition', cat_AbayaSet: 'Poultry Farming', cat_Hijab: 'Agriculture Inputs', cat_KhimarSet: 'Farm Equipment', cat_CottonBorkha: 'Packaged Agro Products', cat_Fashion: 'Seeds & Saplings', cat_Accessories: 'Supplements', cat_Books: 'Agri Books', cat_Gadgets: 'Farm Gadgets', cat_HomeEssentials: 'Other Essentials',
+  cat_FeedFodder: 'Feed & Animal Fodder', cat_Poultry: 'Poultry Rearing', cat_AgroInputs: 'Agro Inputs', cat_FarmEquipment: 'Farm Equipment', cat_SeedsSaplings: 'Seeds & Saplings', cat_Supplements: 'Supplements', cat_AgriBooks: 'Agri Books', cat_FarmGadgets: 'Farm Gadgets', cat_PackagedAgro: 'Packaged Agro Products', cat_OtherEssentials: 'Other Essentials',
   ckFabric: 'Select product type',
   ckSize: 'Select pack size',
   ckPriceVariant: 'Price / pack variant',
@@ -558,6 +560,7 @@ const hi: Translations = {
   starting: '(से)',
   orderBtn: 'ऑर्डर करें',
   cat_Abaya: 'फीड और पशु पोषण', cat_AbayaSet: 'पोल्ट्री फार्मिंग', cat_Hijab: 'कृषि इनपुट', cat_KhimarSet: 'फार्म उपकरण', cat_CottonBorkha: 'पैकेज्ड एग्रो उत्पाद', cat_Fashion: 'बीज और पौधे', cat_Accessories: 'सप्लीमेंट्स', cat_Books: 'कृषि पुस्तकें', cat_Gadgets: 'फार्म गैजेट्स', cat_HomeEssentials: 'अन्य आवश्यकताएं',
+  cat_FeedFodder: 'फीड और पशु चारा', cat_Poultry: 'मुर्गी पालन', cat_AgroInputs: 'कृषि इनपुट', cat_FarmEquipment: 'फार्म उपकरण', cat_SeedsSaplings: 'बीज और पौधे', cat_Supplements: 'सप्लीमेंट्स', cat_AgriBooks: 'कृषि पुस्तकें', cat_FarmGadgets: 'फार्म गैजेट्स', cat_PackagedAgro: 'पैकेज्ड एग्रो उत्पाद', cat_OtherEssentials: 'अन्य आवश्यकताएं',
   ckFabric: 'प्रोडक्ट प्रकार चुनें',
   ckSize: 'पैक साइज चुनें',
   ckPriceVariant: 'मूल्य / पैक वेरिएंट',
@@ -821,6 +824,7 @@ const ur: Translations = {
   starting: '(سے)',
   orderBtn: 'آرڈر کریں',
   cat_Abaya: 'فیڈ اور جانوروں کی غذائیت', cat_AbayaSet: 'پولٹری فارمنگ', cat_Hijab: 'زرعی سامان', cat_KhimarSet: 'فارم کا سامان', cat_CottonBorkha: 'پیک شدہ ایگرو مصنوعات', cat_Fashion: 'بیج اور پودے', cat_Accessories: 'سپلیمنٹس', cat_Books: 'زرعی کتابیں', cat_Gadgets: 'فارم گیجٹس', cat_HomeEssentials: 'دیگر ضروریات',
+  cat_FeedFodder: 'فیڈ اور چارہ', cat_Poultry: 'پولٹری فارمنگ', cat_AgroInputs: 'زرعی سامان', cat_FarmEquipment: 'فارم کا سامان', cat_SeedsSaplings: 'بیج اور پودے', cat_Supplements: 'سپلیمنٹس', cat_AgriBooks: 'زرعی کتابیں', cat_FarmGadgets: 'فارم گیجٹس', cat_PackagedAgro: 'پیک شدہ ایگرو مصنوعات', cat_OtherEssentials: 'دیگر ضروریات',
   ckFabric: 'پروڈکٹ کی قسم منتخب کریں',
   ckSize: 'پیک سائز منتخب کریں',
   ckPriceVariant: 'قیمت / پیک ویرینٹ',
@@ -1123,18 +1127,5 @@ export function useLang() {
   return useContext(LangContext);
 }
 
-export function categoryKey(category: string): string {
-  const map: Record<string, string> = {
-    Abaya: 'cat_Abaya',
-    'Abaya Set': 'cat_AbayaSet',
-    Hijab: 'cat_Hijab',
-    'Khimar Set': 'cat_KhimarSet',
-    'Cotton Borkha': 'cat_CottonBorkha',
-    Fashion: 'cat_Fashion',
-    Accessories: 'cat_Accessories',
-    Books: 'cat_Books',
-    Gadgets: 'cat_Gadgets',
-    'Home Essentials': 'cat_HomeEssentials',
-  };
-  return map[category] ?? 'cat_Fashion';
-}
+export { categoryKey } from './categories';
+export { AGRO_CATEGORIES as CATEGORIES, FASHION_LEGACY_CATEGORIES } from './categories';

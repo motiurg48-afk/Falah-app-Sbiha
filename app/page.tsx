@@ -130,16 +130,16 @@ const PAYMENT_DETAILS = {
 };
 
 const CATEGORIES = [
-  'Abaya',
-  'Abaya Set',
-  'Hijab',
-  'Khimar Set',
-  'Cotton Borkha',
-  'Fashion',
-  'Accessories',
-  'Books',
-  'Gadgets',
-  'Home Essentials',
+  'Feed & Animal Fodder',
+  'Poultry Rearing',
+  'Agro Inputs',
+  'Farm Equipment',
+  'Seeds & Saplings',
+  'Supplements',
+  'Agri Books',
+  'Farm Gadgets',
+  'Packaged Agro Products',
+  'Other Essentials',
 ] as const;
 
 const COLOR_HEX: Record<string, string> = {

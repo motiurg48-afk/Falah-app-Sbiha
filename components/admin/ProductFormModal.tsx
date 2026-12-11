@@ -2,6 +2,7 @@
 import React, { useState } from 'react';
 import { CheckCircle, Loader2, Pencil, Plus, Trash2, X } from 'lucide-react';
 import { createStoreProduct, updateStoreProduct, type StoreProduct } from '@/lib/catalog';
+import { AGRO_CATEGORIES } from '@/lib/categories';
 import { parseOptionsText, serializeOptions, type CustomOptionGroup } from '@/lib/variant-engine';
 import ProductImageField from './ProductImageField';
 
@@ -44,11 +45,10 @@ export default function ProductFormModal({ product, categories, onClose, onSaved
   const isEdit = Boolean(product);
   const [form, setForm] = useState({
     title: product?.title ?? '',
-    category: product?.category || categories[0] || 'Abaya',
+    category: product?.category || categories[0] || AGRO_CATEGORIES[0],
     basePrice: product ? String(product.basePrice) : '',
     regularPrice: product?.regularPrice ? String(product.regularPrice) : '',
     stock: product?.stock != null ? String(product.stock) : '',
-    fabric: product?.fabric ?? '',
     description: product?.description ?? '',
     images: initialImages(product),
     attributes: initialAttributes(product),
@@ -92,7 +92,6 @@ export default function ProductFormModal({ product, categories, onClose, onSaved
       basePrice,
       regularPrice,
       stock,
-      fabric: form.fabric.trim() || null,
       description: form.description.trim() || null,
       extra,
     };
@@ -127,19 +126,13 @@ export default function ProductFormModal({ product, categories, onClose, onSaved
             <label className="text-xs font-bold text-gray-700 block mb-1">Title *</label>
             <input value={form.title} onChange={(e) => setForm({ ...form, title: e.target.value })} className={field} placeholder="যেমন: লেয়ার ফিড - 25 কেজি প্যাক" />
           </div>
-          <div className="grid grid-cols-2 gap-3">
-            <div>
-              <label className="text-xs font-bold text-gray-700 block mb-1">Category</label>
-              <select value={form.category} onChange={(e) => setForm({ ...form, category: e.target.value })} className={`${field} bg-white`}>
-                {categoryOptions.map((c) => (
-                  <option key={c}>{c}</option>
-                ))}
-              </select>
-            </div>
-            <div>
-              <label className="text-xs font-bold text-gray-700 block mb-1">Fabric</label>
-              <input value={form.fabric} onChange={(e) => setForm({ ...form, fabric: e.target.value })} className={field} placeholder="যেমন: লেয়ার ফিড" />
-            </div>
+          <div>
+            <label className="text-xs font-bold text-gray-700 block mb-1">Category</label>
+            <select value={form.category} onChange={(e) => setForm({ ...form, category: e.target.value })} className={`${field} bg-white`}>
+              {categoryOptions.map((c) => (
+                <option key={c}>{c}</option>
+              ))}
+            </select>
           </div>
           <div className="grid grid-cols-3 gap-3">
             <div>
@@ -212,14 +205,14 @@ export default function ProductFormModal({ product, categories, onClose, onSaved
           <div>
             <label className="text-xs font-bold text-gray-700 block mb-1">Custom Options (one group per line)</label>
             <p className="text-[10px] text-gray-400 mb-1 leading-relaxed">
-              ফরম্যাট: GroupName: Option A, Option B +500, Option C -200। যেমন — Color: Black, Blue +200
+              ফরম্যাট: GroupName: Option A, Option B +500, Option C -200। যেমন — Pack Size: 1 kg, 5 kg +400, 25 kg +1800
             </p>
             <textarea
               value={form.optionsText}
               onChange={(e) => setForm({ ...form, optionsText: e.target.value })}
               rows={3}
               className={`${field} resize-none font-mono text-xs`}
-              placeholder={'Color: Black, Blue +200\nWarranty: 6 months, 1 year +500'}
+              placeholder={'Pack Size: 1 kg, 5 kg +400, 25 kg +1800\nBreed: Broiler, Layer, Desi'}
             />
           </div>
           {error && <p className="text-xs text-red-600 font-medium">{error}</p>}

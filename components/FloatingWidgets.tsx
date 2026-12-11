@@ -2,6 +2,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { X, Send, MessageCircle, Headset } from 'lucide-react';
 import { useLang } from '@/lib/i18n';
+import { useBackClose } from '@/lib/modal-layer';
 import { fetchFaqs, type Faq } from '@/lib/supabase';
 import { answerQuery, findProductInText, type ProductInfo } from '@/lib/matiur-brain';
 import { supabase } from '@/lib/supabase';
@@ -72,6 +73,7 @@ export default function FloatingWidgets({ catalog }: { catalog?: ProductInfo[] }
   const bodyRef = useRef<HTMLDivElement>(null);
   const catalogRef = useRef<ProductInfo[]>([]);
   const lastProductRef = useRef<string | null>(null);
+  useBackClose(chatOpen, () => setChatOpen(false));
 
   useEffect(() => {
     fetchFaqs()

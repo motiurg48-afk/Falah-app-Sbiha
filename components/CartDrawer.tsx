@@ -3,6 +3,7 @@ import React, { useState } from 'react';
 import { X, Trash2, Plus, Minus, ShoppingBag, ArrowRight } from 'lucide-react';
 import { useCart } from '@/lib/shop-store';
 import { useLang } from '@/lib/i18n';
+import { useBackClose } from '@/lib/modal-layer';
 
 export default function CartDrawer({
   open,
@@ -14,6 +15,7 @@ export default function CartDrawer({
   onCheckout: () => void;
 }) {
   const { t } = useLang();
+  useBackClose(open, onClose);
   const { items, updateQty, remove, subtotal, clear } = useCart();
   const [clearing, setClearing] = useState(false);
 

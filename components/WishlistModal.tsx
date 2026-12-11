@@ -3,6 +3,7 @@ import React from 'react';
 import { X, Heart, ShoppingBag } from 'lucide-react';
 import { useWishlist } from '@/lib/shop-store';
 import { useLang, categoryKey } from '@/lib/i18n';
+import { useBackClose } from '@/lib/modal-layer';
 
 export default function WishlistModal({
   open,
@@ -15,6 +16,7 @@ export default function WishlistModal({
 }) {
   const { t } = useLang();
   const { items, remove } = useWishlist();
+  useBackClose(open, onClose);
 
   if (!open) return null;
 

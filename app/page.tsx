@@ -37,7 +37,7 @@ import MyAccountModal from '@/components/MyAccountModal';
 import VoiceImageSearch from '@/components/VoiceImageSearch';
 import SizeRecommender from '@/components/product/SizeRecommender';
 import { getCustomGroups, defaultSelection, optionsTotal, optionsLabel } from '@/lib/variant-engine';
-import { pushUiLayer, popUiLayer, setSuppressNextPop } from '@/lib/modal-layer';
+import { pushUiLayer, popUiLayer, setSuppressNextPop, useBackClose } from '@/lib/modal-layer';
 import {
   getShippingCharge,
   INDIAN_STATES,
@@ -290,28 +290,8 @@ function ProductGalleryModal({
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const touchStartX = useRef<number | null>(null);
   const scrollRef = useRef<HTMLDivElement>(null);
-  const closedByBack = useRef(false);
+  useBackClose(true, onClose);
   const [qty, setQty] = useState(1);
-
-  useEffect(() => {
-    if (typeof window === 'undefined') return;
-    pushUiLayer();
-    window.history.pushState({ arsianProduct: true }, '');
-    const onPop = () => {
-      closedByBack.current = true;
-      onClose();
-    };
-    window.addEventListener('popstate', onPop);
-    return () => {
-      window.removeEventListener('popstate', onPop);
-      if (!closedByBack.current) {
-        setSuppressNextPop();
-        window.history.back();
-      }
-      popUiLayer();
-    };
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
 
   useEffect(() => {
     setActive(0);
@@ -880,6 +860,10 @@ export default function HomePage() {
     setQuantity(1);
     setRedeemPoints(0);
   };
+
+  useBackClose(Boolean(selectedProduct), handleCloseCheckout);
+  useBackClose(showInfoDrawer, () => setShowInfoDrawer(false));
+  useBackClose(showWishlist, () => setShowWishlist(false));
 
   const handleOrderSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
